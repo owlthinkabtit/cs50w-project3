@@ -1,0 +1,6 @@
+textarea {
+    min-height: 400px;
+}
+.email-row.unread { background: #ffffff !important; }
+.email-row.read   { background: #eef2f6 !important; }
+.email-row:hover  { outline: 1px solid #d0d7de; }
